@@ -1,0 +1,10 @@
+# Rapports d'audit générés
+Reports/
+WinLynis-*.txt
+WinLynis-*.json
+*.log
+
+# OS / éditeur
+Thumbs.db
+.DS_Store
+desktop.ini
